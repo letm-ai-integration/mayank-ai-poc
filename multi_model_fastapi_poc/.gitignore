@@ -1,0 +1,9 @@
+venv/
+.venv/
+env/
+vector_store/
+.vector_store/
+gradio
+.gradio/
+.vscode/
+vscode

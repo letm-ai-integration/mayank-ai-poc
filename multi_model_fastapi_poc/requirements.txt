@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+requests
+pydantic
+python-dotenv
+pydantic-settings
+streamlit
+langchain
+langchain-groq
+langchain-openai
+langchain-community
+langchain-huggingface
+huggingface-hub
