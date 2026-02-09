@@ -4,11 +4,9 @@ import requests
 API_URL = "http://localhost:8000"
 
 st.set_page_config(page_title="Multi-Model Chat", page_icon="🤖")
-
 st.title("🤖 Multi-Model Chat Interface")
 
 model_type = st.selectbox("Select Model", ["groq", "ollama", "openai", "huggingface"])
-
 prompt = st.text_area("Your Prompt", placeholder="Enter your question...", height=100)
 
 if st.button("Send", type="primary"):

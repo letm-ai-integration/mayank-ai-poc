@@ -1,0 +1,25 @@
+# Environment
+.env
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+logs/
+*.log
+
+# Gradio
+.gradio/
+
+# OS
+.DS_Store
+Thumbs.db

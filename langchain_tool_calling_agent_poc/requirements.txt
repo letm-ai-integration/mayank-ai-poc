@@ -1,0 +1,14 @@
+# Core Dependencies
+langchain
+langchain-community
+langchain-core
+langchain-ollama
+langchain-groq
+
+# Tools & APIs
+requests
+python-dotenv
+wikipedia
+
+# UI
+gradio

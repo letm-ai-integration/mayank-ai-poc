@@ -1,9 +1,31 @@
+# Environment variables
+.env
+
+# Virtual environment
 venv/
-.venv/
 env/
-vector_store/
-.vector_store/
-gradio
-.gradio/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
 .vscode/
-vscode
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Distribution
+dist/
+build/
+*.egg-info/
