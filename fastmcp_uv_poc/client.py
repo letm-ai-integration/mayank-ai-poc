@@ -8,7 +8,7 @@ from mcp.client.stdio import stdio_client
 # Setup logging to see the raw JSON messages
 # We set the level to DEBUG for the mcp library to see raw messages
 logging.basicConfig(level=logging.INFO) # Keep main level at INFO
-logging.getLogger("mcp").setLevel(logging.DEBUG) # Only mcp logs at DEBUG
+logging.getLogger("mcp").setLevel(logging.DEBUG) 
 
 async def run_client():
     python_path = os.path.join(os.getcwd(), ".venv", "Scripts", "python.exe")
